@@ -246,6 +246,26 @@
       }
     },
     {
+      "id": "eia-nordic-2027",
+      "title": "Nordic Energy Informatics Academy Conference 2027 (EIA Nordic 2027)",
+      "shortTitle": "Nordic Energy Informatics 2027",
+      "website": "https://www.nordicenergyinformatics.academy/eia-nordic-conference-2027",
+      "notionUrl": "",
+      "org": null,
+      "year": 2027,
+      "location": "The Arctic University of Norway, Tromsø, Norway",
+      "acceptanceRate": null,
+      "dates": {
+        "start": "2027-06-16",
+        "end": "2027-06-18"
+      },
+      "submissionOpens": null,
+      "deadlines": {
+        "abstract": null,
+        "fullPaper": "2027-02-28"
+      }
+    },
+    {
       "id": "3b9d565d-e076-8117-b3a6-c0f09f0e7648",
       "title": "IEEE PES GM 2027",
       "shortTitle": "IEEE PES GM 2027",
